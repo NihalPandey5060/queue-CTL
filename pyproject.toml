@@ -1,0 +1,18 @@
+[project]
+name = "queuectl"
+version = "0.1.0"
+description = "CLI based background job queue"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "click",
+    "rich",
+    "python-dateutil",
+    "pydantic"
+]
+
+[project.scripts]
+queuectl = "queuectl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

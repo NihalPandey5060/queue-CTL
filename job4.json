@@ -1,0 +1,7 @@
+{
+  "id": "job4",
+  "command": "exit 1",
+  "state": "pending",
+  "attempts": 0,
+  "max_retries": 3
+}

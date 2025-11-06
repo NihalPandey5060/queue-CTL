@@ -1,0 +1,8 @@
+{
+  "id": "job2",
+  "command": "echo from queue",
+  "state": "pending",
+  "attempts": 0,
+  "max_retries": 3,
+  "created_at": "2025-11-06T10:30:00"
+}

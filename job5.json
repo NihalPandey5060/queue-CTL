@@ -1,0 +1,1 @@
+{ "id":"job5", "command":"exit 1", "max_retries":3 }
